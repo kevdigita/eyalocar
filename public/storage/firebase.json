@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "advanced-eyalocar",
+  "private_key_id": "f4f3813c9e5fbc09f7c46e7089e2c7d7ab0438d2",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEugIBADANBgkqhkiG9w0BAQEFAASCBKQwggSgAgEAAoIBAQCxN9+zEa4N0ot5\nMnuJcgsgJWkR6dkEiymL2ZOgjU4HIqMtpehxVBI3IgE89otfPZWKbqC6kd2EptIO\nwXpuH6cw8Sao+qaDQvKqBn8Vm8UVZwDoh1tKmF2X7+GqSa4DbjH/9qCPNH4Pmpw5\nyGpxgLzFbw+nOXS/ieXA8+a5JcSZzDShTslctnHoZFjazTCT/essIlfdtVYBnLeY\nJ9DVEtRwLbbAvouO5X6CS8NZxCBZh/JXe7ezwnIjSyVIGV5Zsp85clCo9dGGaeRt\n0YaJsB2dTUzuNzCQM2h3e3pzlrqojAAmQw8bKIKUpNbyw3pBYKRu6vGL+3kyeAPc\n5NaDoOVxAgMBAAECggEAIaX9u/bZ6Pb2k3sB2M2GDkL8KbIQihvQNiUIMj5SN+mc\nOREcytPPJ5e1y3j2ao17ZM7vhq0mdcbk8HdNAzbQXGsVT5VT421lPOJB4/zxFUi6\n8+urakT21F/wJZCa0Tztkm+l+braSqUtD42dpFJwxT36p2Ix6CJLNPE6eCITK644\nNrQ536Qg2GoThfYNauHl+jOJnX7dSUyjI580bppDFZFt6WBmJPPHn/b7vNBNHGxZ\np+zkAvAHgkYKTRuuSthVYR/w/YjkW00tfIBbenekzPX5k9HonsJzxFGZPnihOcir\nCSWRlgnAHgcPZWfSGSSt9mOi6zZIvbX+T9x0mx9udwKBgQDxPw8oFlTTHDH6dbIb\n43FtMg+lQmEUsND/aVXOzm/PU2uEhXCL0mAa4R6tx37Lp09fxu81uBpVIgAcaChg\nNAktLCgbZtDWYRpYFyjMqfF4GXgRduaa3Ed6V3dmuP/4rVSoG+rkU8XJIvxSxSKM\nMaBtmFi8y0607R5HJqYnllHn6wKBgQC8DmTwAA1yObK28LkK8Huv1Vw4Esa873Iq\noAbEKBhC9/FkHWfee7UYqrhBofJXSKQlpUPQe5lqPXfUsDZgkVk/VH8md4YECiIT\ncqwkQBCf2E9svhtSkddI3fAxJZTR4C96e8A4cokkKR/h44+4dZd6PoD66i/eeIAd\nl9UdGqFNEwKBgFi6gLCVxgz/ScJ8l016kbU/vFFj4KDjh3rpGw49DxKJ8/mBuqsy\nbPZ15fq0bQYqOx9W45Q2ajj1kGTiSjdX7CgZHYc2gYjXngDYQ8FCn/U0KN0Dhj1e\n10s/8EJvuHWWCpTp77KavRwFKhinONWnSwIEDl8hx4jzzTcOF/5nYyiRAn8GnHrv\n9RCD84NU6yGWQN4YUGftkLtr6P8agIW8X6x6rjzOSDpel/rF4zqXFBpw9xzONgEs\nUywRkBemYouG2ZVJpK7Tq2AKxFBuXpmurJHpDLG+IPDU9kubRDItiCSzPC5vH+qi\nEWTA4LE+P8HNulSY95mROKp2J8ZZQ/06CLWjAoGAZNGwPBVud3elRAJqr1qmutcQ\ni39FH0kSGRDs6Sef+0aF8z11uWeKhwidd3y2tgOhHH8BRUxO9i17bHanBQAB39zW\nEyUSaoDbNUaXU6ye+dsMoWPFOFxMQn4KswsBIDZTTfS8yr3Nea83R5TDbMgW+m6d\nBSC14xi/DOFapUFhc4U=\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-tb0ap@advanced-eyalocar.iam.gserviceaccount.com",
+  "client_id": "101740824321098900235",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-tb0ap%40advanced-eyalocar.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
