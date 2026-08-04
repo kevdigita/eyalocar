@@ -1,4 +1,7 @@
 @extends('arsha.app',['title' => "Guides touristiques"])
+<script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+<link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
 
 @section('content')
 
@@ -70,6 +73,21 @@
 
     label{
     font-weight:bold;
+    }
+
+    .select2-container {
+        width: 100% !important;
+        margin-top: 6px;
+        margin-bottom: 16px;
+    }
+    .select2-container--default .select2-selection--multiple {
+        border: none;
+        border-bottom: 1px solid #114912;
+        border-radius: 0;
+        min-height: 44px;
+    }
+    .select2-container--default.select2-container--focus .select2-selection--multiple {
+        border-bottom: 1px solid #114912;
     }
   </style>
 
@@ -211,31 +229,31 @@
                             <input type="text" maxlength="255" name="guide_bio" placeholder="Présentation / biographie">
                         </div>
 
-                        <div class="col-lg-12">
-                            <label>Langues parlées</label><br>
-                            @foreach(['fr' => 'Français','en' => 'Anglais','ar' => 'Arabe','es' => 'Espagnol','zh' => 'Chinois','de' => 'Allemand'] as $code => $lbl)
-                            <label style="font-weight:normal;display:inline-block;width:auto;margin-right:15px;">
-                                <input type="checkbox" style="width:auto;" name="guide_languages[]" value="{{$code}}"> {{$lbl}}
-                            </label>
-                            @endforeach
+                        <div class="col-lg-4">
+                            <label>Langues parlées</label>
+                            <select name="guide_languages[]" class="guide-select2" multiple data-placeholder="Choisir les langues...">
+                                @foreach(['fr' => 'Français','en' => 'Anglais','ar' => 'Arabe','es' => 'Espagnol','zh' => 'Chinois','de' => 'Allemand'] as $code => $lbl)
+                                <option value="{{$code}}">{{$lbl}}</option>
+                                @endforeach
+                            </select>
                         </div>
 
-                        <div class="col-lg-12">
-                            <label>Spécialités</label><br>
-                            @foreach(['culture' => 'Culture','safari' => 'Safari','gastronomie' => 'Gastronomie','randonnee' => 'Randonnée','histoire' => 'Histoire','affaires' => 'Affaires'] as $code => $lbl)
-                            <label style="font-weight:normal;display:inline-block;width:auto;margin-right:15px;">
-                                <input type="checkbox" style="width:auto;" name="guide_specialties[]" value="{{$code}}"> {{$lbl}}
-                            </label>
-                            @endforeach
+                        <div class="col-lg-4">
+                            <label>Spécialités</label>
+                            <select name="guide_specialties[]" class="guide-select2" multiple data-placeholder="Choisir les spécialités...">
+                                @foreach(['culture' => 'Culture','safari' => 'Safari','gastronomie' => 'Gastronomie','randonnee' => 'Randonnée','histoire' => 'Histoire','affaires' => 'Affaires'] as $code => $lbl)
+                                <option value="{{$code}}">{{$lbl}}</option>
+                                @endforeach
+                            </select>
                         </div>
 
-                        <div class="col-lg-12">
-                            <label>Services proposés</label><br>
-                            @foreach(['guide_prive' => 'Guide privé','guide_groupe' => 'Guide de groupe','chauffeur_guide' => 'Chauffeur-guide','traduction' => 'Traduction','assistance_aeroport' => 'Assistance à l\'aéroport','organisation_circuits' => 'Organisation de circuits','reservation_hotels' => 'Réservation d\'hôtels','transport' => 'Transport'] as $code => $lbl)
-                            <label style="font-weight:normal;display:inline-block;width:auto;margin-right:15px;">
-                                <input type="checkbox" style="width:auto;" name="guide_services[]" value="{{$code}}"> {{$lbl}}
-                            </label>
-                            @endforeach
+                        <div class="col-lg-4">
+                            <label>Services proposés</label>
+                            <select name="guide_services[]" class="guide-select2" multiple data-placeholder="Choisir les services...">
+                                @foreach(['guide_prive' => 'Guide privé','guide_groupe' => 'Guide de groupe','chauffeur_guide' => 'Chauffeur-guide','traduction' => 'Traduction','assistance_aeroport' => 'Assistance à l\'aéroport','organisation_circuits' => 'Organisation de circuits','reservation_hotels' => 'Réservation d\'hôtels','transport' => 'Transport'] as $code => $lbl)
+                                <option value="{{$code}}">{{$lbl}}</option>
+                                @endforeach
+                            </select>
                         </div>
 
                         <div class="col-lg-6">
@@ -295,5 +313,14 @@
     }
 
     document.getElementsByClassName("tablinks")[0].click();
+
+    $(document).ready(function () {
+        $('.guide-select2').select2({
+            width: '100%',
+            language: {
+                noResults: function () { return "Aucun résultat trouvé"; }
+            }
+        });
+    });
 </script>
 @endsection
